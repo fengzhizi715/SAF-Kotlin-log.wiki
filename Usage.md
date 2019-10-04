@@ -1,4 +1,4 @@
-* # Tag
+# Tag
 
 如果不考虑显示日志的tag，可以直接使用，L 会提供默认的tag。
 
@@ -41,6 +41,7 @@ kotlin中的使用方法：
 ```kotlin
 L.logLevel= LogLevel.INFO
 ```
+
 # Basic
 
 以e、w、i、d打印的日志风格如下：<br>
@@ -92,6 +93,7 @@ L.json(obj);
         idd.add(456D);
         L.json(idd);
 ```
+
 打印效果：
 
 ![](https://github.com/fengzhizi715/SAF-Kotlin-log/blob/HEAD/images/List.png)
@@ -118,6 +120,7 @@ L.json(obj);
         map3.put("tt",false);
         L.json(map3);
 ```
+
 打印效果：
 
 ![](https://github.com/fengzhizi715/SAF-Kotlin-log/blob/HEAD/images/Map.png)
@@ -144,11 +147,12 @@ L.json(obj);
 
         L.json(jsonString);
 ``` 
+
 打印效果：
 
 ![](https://github.com/fengzhizi715/SAF-Kotlin-log/blob/HEAD/images/Json_String.png)
 
-### 4.4 将Reference格式化打印
+## Reference
 
 ```java
         User u = new User();
@@ -157,14 +161,17 @@ L.json(obj);
         
         L.json(new WeakReference<User>(u));
 ```
+
 打印效果：
 
-![](images/Reference.png)
+![](https://github.com/fengzhizi715/SAF-Kotlin-log/blob/HEAD/images/Reference.png)
 
-### 4.5 将Throwable格式化打印
+### 4.5 Throwable
+
 ```java
 L.json(new NullPointerException("this object is null"));
 ```
+
 打印效果：
 
 ![](images/Throwable.png)
