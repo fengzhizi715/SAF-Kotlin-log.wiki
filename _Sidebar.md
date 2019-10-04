@@ -9,6 +9,14 @@
 * LogLevel
 * Basic
 * Object
+  * List、Set
+  * Map
+  * JSON String
+  * Reference
+  * Throwable
+  * Bundle
+  * Intent
+  * Uri
 * Header
 * Kotlin
 
