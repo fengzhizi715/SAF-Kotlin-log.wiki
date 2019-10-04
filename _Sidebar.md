@@ -5,6 +5,12 @@
 
 ## Usage
 
+* Tag
+* LogLevel
+* Basic
+* Object
+* Header
+* Kotlin
 
 ## Information
 
