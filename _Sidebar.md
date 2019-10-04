@@ -12,9 +12,9 @@
   * [List、Set](https://github.com/fengzhizi715/SAF-Kotlin-log/wiki/Usage#listset)
   * [Map](https://github.com/fengzhizi715/SAF-Kotlin-log/wiki/Usage#map)
   * [JSON String](https://github.com/fengzhizi715/SAF-Kotlin-log/wiki/Usage#json-string)
-  * Reference
-  * Throwable
-  * Bundle
+  * [Reference](https://github.com/fengzhizi715/SAF-Kotlin-log/wiki/Usage#reference)
+  * [Throwable](https://github.com/fengzhizi715/SAF-Kotlin-log/wiki/Usage#throwable)
+  * [Bundle](https://github.com/fengzhizi715/SAF-Kotlin-log/wiki/Usage#bundle)
   * Intent
   * Uri
 * Header
