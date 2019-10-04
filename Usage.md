@@ -66,9 +66,12 @@ Object obj = ...
 L.json(obj);
 ```
 
-## 4.支持各种对象类型的打印
+# Object
+
 多种对象类型都可以使用json()方法打印成json风格。
-### 4.1 将List、Set格式化打印
+
+## List、Set
+
 ```java
         User u = new User();
         u.userName = "tony";
@@ -91,7 +94,7 @@ L.json(obj);
 ```
 打印效果：
 
-![](images/List.png)
+![](https://github.com/fengzhizi715/SAF-Kotlin-log/blob/HEAD/images/List.png)
 
 ### 4.2 将Map格式化打印
 ```java
