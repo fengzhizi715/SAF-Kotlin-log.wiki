@@ -195,7 +195,7 @@ L.json(new NullPointerException("this object is null"));
 
 ![](https://github.com/fengzhizi715/SAF-Kotlin-log/blob/HEAD/images/Bundle.png)
 
-### 4.7 将Intent格式化打印
+## Intent
 
 ```java
         User u = new User();
@@ -215,24 +215,27 @@ L.json(new NullPointerException("this object is null"));
 
 打印效果：
 
-![](images/Intent.png)
+![](https://github.com/fengzhizi715/SAF-Kotlin-log/blob/HEAD/images/Intent.png)
 
-### 4.8 将Uri格式化打印
+## Uri
+
 ```java
         Uri uri = Uri.parse("http://www.java2s.com:8080/yourpath/fileName.htm?stove=10&path=32&id=4#harvic");
         L.json(uri);
 ```
+
 打印效果：
 
-![](images/Uri.png)
+![](https://github.com/fengzhizi715/SAF-Kotlin-log/blob/HEAD/images/Uri.png)
 
-## 5.自定义Header
+# Header
 
 我们公司之前的产品是做deep link以及移动端广告相关的sdk。从开发这些产品中，我们获得的经验是日志里要是能够记录手机的一些信息，方便根据机型和操作系统版本来调试bug就好了。
 
 由此产生了L的Header。通常情况下，把手机的一些信息放入Header中，方便调试时一眼识别手机出的机型、操作系统版本号、App版本号等等。一旦定义好Header，所有使用L的日志上都会显示Header的内容。
 
-## 6.针对Kotlin项目的优化
+# Kotlin
+
 借助Kotlin的扩展函数的特性，任何对象都可以使用`json()`方法来打印其自身。
 
 也支持形如：
