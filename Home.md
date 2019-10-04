@@ -20,4 +20,4 @@
 
 # SAF-Kotlin-log 的设计：
 
-![](images/L.png)
+![](https://github.com/fengzhizi715/SAF-Kotlin-log/blob/HEAD/images/L.png)
