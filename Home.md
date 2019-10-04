@@ -22,3 +22,21 @@
 
 下图是 saf_log_core、saf_log_file 模块的 uml 类图
 ![](https://github.com/fengzhizi715/SAF-Kotlin-log/blob/HEAD/images/L.png)
+
+L：负责初始化日志框架、日志的配置、打印日志的方法、使用日志级别、添加 Printer 等。
+
+L+Extension：是 L 的扩展函数，稍后会提到。
+
+LoggerPrinter：存放日志打印需要的一些常量。
+
+Parser：是一个接口，用于将特定的对象进行格式化。
+
+Printer：是一个接口，用于打印日志，支持打印日志输出到 Console、File 等。
+
+Formatter：是一个接口，格式化日志，便于 Printer 进行打印。每一个 Printer 包含一个自身的 Formatter。
+
+BaseHandler：是一个抽象类，用于封装责任链中每个处理者具体的处理方式。
+
+换言之，Parser 用于将对象解析成字符串。Printer 用于打印、输出日志。Formatter 用于格式化日志，便于 Printer 使用。
+
+而各个 Handler 继承了 BaseHandler 并实现了 Parser 接口。Handler 的职责是格式化某一种类型的对象，以便于利用 L 的 Printer 进行打印。
