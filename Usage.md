@@ -1,4 +1,4 @@
-# Tag
+* # Tag
 
 如果不考虑显示日志的tag，可以直接使用，L 会提供默认的tag。
 
@@ -96,7 +96,8 @@ L.json(obj);
 
 ![](https://github.com/fengzhizi715/SAF-Kotlin-log/blob/HEAD/images/List.png)
 
-### 4.2 将Map格式化打印
+## Map
+
 ```java
         User u = new User();
         u.userName = "tony";
@@ -119,9 +120,10 @@ L.json(obj);
 ```
 打印效果：
 
-![](images/Map.png)
+![](https://github.com/fengzhizi715/SAF-Kotlin-log/blob/HEAD/images/Map.png)
 
-### 4.3 将JSON字符串格式化打印
+## JSON String
+
 ```java
         String jsonString = "{\n" +
                 "    \"employees\": [\n" +
@@ -144,9 +146,10 @@ L.json(obj);
 ``` 
 打印效果：
 
-![](images/Json_String.png)
+![](https://github.com/fengzhizi715/SAF-Kotlin-log/blob/HEAD/images/Json_String.png)
 
 ### 4.4 将Reference格式化打印
+
 ```java
         User u = new User();
         u.userName = "tony";
