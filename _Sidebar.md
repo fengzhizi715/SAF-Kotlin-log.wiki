@@ -15,10 +15,10 @@
   * [Reference](https://github.com/fengzhizi715/SAF-Kotlin-log/wiki/Usage#reference)
   * [Throwable](https://github.com/fengzhizi715/SAF-Kotlin-log/wiki/Usage#throwable)
   * [Bundle](https://github.com/fengzhizi715/SAF-Kotlin-log/wiki/Usage#bundle)
-  * Intent
-  * Uri
-* Header
-* Kotlin
+  * [Intent](https://github.com/fengzhizi715/SAF-Kotlin-log/wiki/Usage#intent)
+  * [Uri](https://github.com/fengzhizi715/SAF-Kotlin-log/wiki/Usage#uri)
+* [Header](https://github.com/fengzhizi715/SAF-Kotlin-log/wiki/Usage#header)
+* [Kotlin](https://github.com/fengzhizi715/SAF-Kotlin-log/wiki/Usage#kotlin)
 * File Store
 
 ## Information
