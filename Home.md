@@ -20,4 +20,5 @@
 
 # SAF-Kotlin-log 的设计：
 
+下图是 saf_log_core、saf_log_file 模块的 uml 类图
 ![](https://github.com/fengzhizi715/SAF-Kotlin-log/blob/HEAD/images/L.png)
