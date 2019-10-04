@@ -1,4 +1,4 @@
-## 1.tag使用
+# Tag
 
 如果不考虑显示日志的tag，可以直接使用，L 会提供默认的tag。
 
@@ -16,7 +16,7 @@ L.init(this.getClass());
 
 当然，init() 除了支持传递 Class 对象，还支持传 String 对象。
 
-## 2.日志级别
+# LogLevel
 
 支持以下几种日志级别，除此之外还能将任何对象打印成json格式
 
@@ -41,7 +41,7 @@ kotlin中的使用方法：
 ```kotlin
 L.logLevel= LogLevel.INFO
 ```
-## 3.打印日志
+# Basic
 
 以e、w、i、d打印的日志风格如下：<br>
 第一行显示线程名<br>
