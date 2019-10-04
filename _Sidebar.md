@@ -8,4 +8,4 @@
 
 ## Information
 
-* [ChangeLog](https://github.com/fengzhizi715/RxCache/blob/master/CHANGELOG.md)
+* [ChangeLog](https://github.com/fengzhizi715/SAF-Kotlin-log/blob/HEAD/CHANGELOG.md)
