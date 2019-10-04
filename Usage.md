@@ -166,7 +166,7 @@ L.json(obj);
 
 ![](https://github.com/fengzhizi715/SAF-Kotlin-log/blob/HEAD/images/Reference.png)
 
-### 4.5 Throwable
+## Throwable
 
 ```java
 L.json(new NullPointerException("this object is null"));
@@ -174,9 +174,10 @@ L.json(new NullPointerException("this object is null"));
 
 打印效果：
 
-![](images/Throwable.png)
+![](https://github.com/fengzhizi715/SAF-Kotlin-log/blob/HEAD/images/Throwable.png)
 
-### 4.6 将Bundle格式化打印
+## Bundle
+
 ```java
         User u = new User();
         u.userName = "tony";
@@ -189,11 +190,13 @@ L.json(new NullPointerException("this object is null"));
         bundle.putSerializable("key4",u);
         L.json(bundle);
 ```
+
 打印效果：
 
-![](images/Bundle.png)
+![](https://github.com/fengzhizi715/SAF-Kotlin-log/blob/HEAD/images/Bundle.png)
 
 ### 4.7 将Intent格式化打印
+
 ```java
         User u = new User();
         u.userName = "tony";
@@ -209,6 +212,7 @@ L.json(new NullPointerException("this object is null"));
         i.putExtras(bundle);
         L.json(i);
 ```
+
 打印效果：
 
 ![](images/Intent.png)
