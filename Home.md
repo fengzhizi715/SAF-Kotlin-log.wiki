@@ -21,11 +21,12 @@
 # SAF-Kotlin-log 的设计：
 
 下图是 saf_log_core、saf_log_file 模块的 uml 类图
+
 ![](https://github.com/fengzhizi715/SAF-Kotlin-log/blob/HEAD/images/L.png)
 
 L：负责初始化日志框架、日志的配置、打印日志的方法、使用日志级别、添加 Printer 等。
 
-L+Extension：是 L 的扩展函数，稍后会提到。
+L+Extension：是 L 的扩展函数。
 
 LoggerPrinter：存放日志打印需要的一些常量。
 
