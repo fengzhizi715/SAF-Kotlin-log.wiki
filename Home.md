@@ -20,7 +20,7 @@
 * 提供单独的基于 OkHttp 的日志拦截器，能够打印 request、response 信息，便于网络接口的调试。
 # SAF-Kotlin-log 的设计：
 
-下图是 saf_log_core、saf_log_file 模块的 uml 类图
+下图是 core、file 模块的 uml 类图
 
 ![](https://github.com/fengzhizi715/SAF-Kotlin-log/blob/HEAD/images/L.png)
 
