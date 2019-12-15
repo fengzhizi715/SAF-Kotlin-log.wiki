@@ -11,6 +11,8 @@ implementation 'com.safframework.log:saf-log-converter-fastjson:<latest-version>
 
 # Configuration
 
+可以在 Application 中配置 L 的初始化
+
 ```kotlin
 object LogManager {
 
