@@ -6,6 +6,7 @@
 ## Configuration
 
 * [Setup](https://github.com/fengzhizi715/SAF-Kotlin-log/wiki/Configuration#setup)
+* [Configuration](https://github.com/fengzhizi715/SAF-Kotlin-log/wiki/Configuration#configuration)
 
 ## Usage
 
