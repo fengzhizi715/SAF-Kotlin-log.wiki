@@ -5,7 +5,7 @@
 
 ## Usage
 
-* [Setup]()
+* [Setup](https://github.com/fengzhizi715/SAF-Kotlin-log/wiki/Usage#setup)
 * [Tag](https://github.com/fengzhizi715/SAF-Kotlin-log/wiki/Usage#tag)
 * [LogLevel](https://github.com/fengzhizi715/SAF-Kotlin-log/wiki/Usage#loglevel)
 * [Basic](https://github.com/fengzhizi715/SAF-Kotlin-log/wiki/Usage#basic)
