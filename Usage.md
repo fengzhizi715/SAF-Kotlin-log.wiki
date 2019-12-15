@@ -1,4 +1,4 @@
-#Setup
+# Setup
 
 使用 L 时，至少需要 saf-log-core 模块。
 
