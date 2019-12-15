@@ -8,3 +8,5 @@
 implementation 'com.safframework.log:saf-log-core:<latest-version>'
 implementation 'com.safframework.log:saf-log-converter-fastjson:<latest-version>'
 ```
+
+# Configuration
