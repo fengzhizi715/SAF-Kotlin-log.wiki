@@ -10,3 +10,33 @@ implementation 'com.safframework.log:saf-log-converter-fastjson:<latest-version>
 ```
 
 # Configuration
+
+```kotlin
+object LogManager {
+
+    const val PREFIX_APP = "recycle_machine-app-"
+    const val SEVEN_DAYS:Long = 24*3600*1000*7
+
+    private val filePrinter: FilePrinter by lazy {
+
+        var sdcardPath = "/sdcard/recycle_machine"
+        val f = Environment.getExternalStorageDirectory()
+        if (f != null) {
+            sdcardPath = f.absolutePath + "/recycle_machine/app"
+        }
+
+        FileBuilder().folderPath(sdcardPath).fileNameGenerator(MTAFileNameGenerator(PREFIX_APP)).cleanStrategy(FileLastModifiedCleanStrategy(SEVEN_DAYS)).build()
+    }
+
+    @JvmStatic
+    fun initLog() {
+
+        configL {
+            converter = GsonConverter()
+        }.apply {
+            addPrinter(filePrinter)
+        }
+
+    }
+}
+```
