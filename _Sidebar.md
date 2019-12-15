@@ -3,6 +3,8 @@
 * [Introduction](https://github.com/fengzhizi715/SAF-Kotlin-log/wiki#saf-kotlin-log)
 * [Features](https://github.com/fengzhizi715/SAF-Kotlin-log/wiki#feature)
 
+## Configuration
+
 ## Usage
 
 * [Setup](https://github.com/fengzhizi715/SAF-Kotlin-log/wiki/Usage#setup)
