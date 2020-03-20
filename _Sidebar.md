@@ -26,6 +26,7 @@
 * [Kotlin](https://github.com/fengzhizi715/SAF-Kotlin-log/wiki/Usage#kotlin)
 * [File Store](https://github.com/fengzhizi715/SAF-Kotlin-log/wiki/File-Store)
 * [OkHttp](https://github.com/fengzhizi715/SAF-Kotlin-log/wiki/OkHttp)
+* Debug View
 
 ## Information
 
