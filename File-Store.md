@@ -10,7 +10,46 @@
         )).cleanStrategy(cleanStrategy).build()
 ```
 
+FileBuilder 构造的 FilePrinter 包含了文件名的生成策略、文件清理的策略。 
 
+一个完整的 LogManager ，
+
+```kotlin
+object LogManager {
+
+    const val PREFIX_APP = "netdiagnose-app-"
+
+    const val SEVEN_DAYS:Long = 24*3600*1000*7
+
+    private val cleanStrategy = FileLastModifiedCleanStrategy(SEVEN_DAYS)
+
+    val filePrinter: FilePrinter by lazy {
+
+        var sdcardPath = "/sdcard/netdiagnose"
+        val f = Environment.getExternalStorageDirectory()
+        if (f != null) {
+            sdcardPath = f.absolutePath + "/netdiagnose/app"
+        }
+
+        FileBuilder().folderPath(sdcardPath).fileNameGenerator(NetdiagnoseFileNameGenerator(
+            PREFIX_APP
+        )).cleanStrategy(cleanStrategy).build()
+    }
+
+    @JvmStatic
+    fun initLog() {
+
+        configL {
+
+            header = "App Version ${App.CONTEXT.getAppVersion()}"
+
+            converter = GsonConverter()
+        }.apply {
+            addPrinter(filePrinter)
+        }
+    }
+}
+```
 
 # 适配 Android 10
 targetSdkVersion 29
