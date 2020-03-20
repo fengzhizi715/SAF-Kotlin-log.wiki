@@ -12,7 +12,7 @@
 
 FileBuilder 构造的 FilePrinter 包含了文件名的生成策略、文件清理的策略。 
 
-一个完整的 LogManager ,大致如下：
+一个完整的 LogManager, 大致如下：
 
 ```kotlin
 object LogManager {
