@@ -3,7 +3,7 @@
 需要添加如下的依赖：
 
 ```groovy
-implementation 'com.safframework.log:saf-log-file:<latest-version>'
+implementation 'com.github.fengzhizi715.SAF-Kotlin-log:file:<latest-version>'
 ```
 
 # 使用
