@@ -43,7 +43,7 @@ object LogManager {
 }
 ```
 
-配置 App Crash 日志到文件中
+另外，也可以配置 App Crash 日志到文件中
 
 ```kotlin
         crashPrinter = FileBuilder().folderPath("/storage/emulated/0/crash_logs").build()
