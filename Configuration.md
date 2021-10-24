@@ -42,3 +42,11 @@ object LogManager {
     }
 }
 ```
+
+```kotlin
+        CrashUtils.init(tag = "crashTag",printer = crashPrinter, onCrashListener = object : CrashUtils.OnCrashListener {
+            override fun onCrash(crashInfo: String, e: Throwable) {
+
+            }
+        })
+```
