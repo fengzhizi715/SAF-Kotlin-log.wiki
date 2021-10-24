@@ -43,7 +43,11 @@ object LogManager {
 }
 ```
 
+配置 App Crash 日志到文件中
+
 ```kotlin
+        crashPrinter = FileBuilder().folderPath("/storage/emulated/0/crash_logs").build()
+
         CrashUtils.init(tag = "crashTag",printer = crashPrinter, onCrashListener = object : CrashUtils.OnCrashListener {
             override fun onCrash(crashInfo: String, e: Throwable) {
 
