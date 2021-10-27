@@ -242,9 +242,23 @@ L.json(new NullPointerException("this object is null"));
 
 # Crash Log
 
+App Crash 时，产生的日志也可以存到文件中
+
+在 Application 中作如下的配置，即可
+
+```kotlin
+        crashPrinter = FileBuilder().folderPath("/storage/emulated/0/crash_logs").build()
+
+        CrashUtils.init(tag = "crashTag",printer = crashPrinter, onCrashListener = object : CrashUtils.OnCrashListener {
+            override fun onCrash(crashInfo: String, e: Throwable) {
+
+            }
+        })
+```
+
 # Kotlin
 
-借助Kotlin的扩展函数的特性，任何对象都可以使用`json()`方法来打印其自身。
+借助 Kotlin 的扩展函数的特性，任何对象都可以使用`json()`方法来打印其自身。
 
 也支持形如：
 
