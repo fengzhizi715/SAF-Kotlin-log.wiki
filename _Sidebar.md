@@ -23,7 +23,6 @@
   * [Intent](https://github.com/fengzhizi715/SAF-Kotlin-log/wiki/Usage#intent)
   * [Uri](https://github.com/fengzhizi715/SAF-Kotlin-log/wiki/Usage#uri)
 * [Header](https://github.com/fengzhizi715/SAF-Kotlin-log/wiki/Usage#header)
-* [Crash Log](https://github.com/fengzhizi715/SAF-Kotlin-log/wiki/Usage#crash-log)
 * [Kotlin](https://github.com/fengzhizi715/SAF-Kotlin-log/wiki/Usage#kotlin)
 * [File Store](https://github.com/fengzhizi715/SAF-Kotlin-log/wiki/File-Store)
 * [OkHttp](https://github.com/fengzhizi715/SAF-Kotlin-log/wiki/OkHttp)
