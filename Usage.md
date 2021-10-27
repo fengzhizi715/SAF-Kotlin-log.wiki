@@ -169,6 +169,12 @@ L.json(obj);
 ## Throwable
 
 ```java
+L.e(new NullPointerException("this object is null"));
+```
+
+或者
+
+```java
 L.json(new NullPointerException("this object is null"));
 ```
 
