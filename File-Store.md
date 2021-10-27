@@ -63,3 +63,20 @@ targetSdkVersion 29
 
 AndroidManifest.xml 中 application 添加如下的属性:
 android:requestLegacyExternalStorage="true"
+
+
+# Crash Log
+
+App Crash 时，产生的日志也可以存到文件中
+
+在 Application 中作如下的配置，即可
+
+```kotlin
+        crashPrinter = FileBuilder().folderPath("/storage/emulated/0/crash_logs").build()
+
+        CrashUtils.init(tag = "crashTag",printer = crashPrinter, onCrashListener = object : CrashUtils.OnCrashListener {
+            override fun onCrash(crashInfo: String, e: Throwable) {
+
+            }
+        })
+```
