@@ -240,22 +240,6 @@ L.json(new NullPointerException("this object is null"));
 
 由此产生了 L 的Header。通常情况下，把手机的一些信息放入 Header 中，方便调试时一眼识别手机出的机型、操作系统版本号、App版本号等等。一旦定义好 Header，所有使用 L 的日志上都会显示 Header 的内容。
 
-# Crash Log
-
-App Crash 时，产生的日志也可以存到文件中
-
-在 Application 中作如下的配置，即可
-
-```kotlin
-        crashPrinter = FileBuilder().folderPath("/storage/emulated/0/crash_logs").build()
-
-        CrashUtils.init(tag = "crashTag",printer = crashPrinter, onCrashListener = object : CrashUtils.OnCrashListener {
-            override fun onCrash(crashInfo: String, e: Throwable) {
-
-            }
-        })
-```
-
 # Kotlin
 
 借助 Kotlin 的扩展函数的特性，任何对象都可以使用`json()`方法来打印其自身。
